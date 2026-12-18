@@ -29,7 +29,10 @@ Uzima inspiraciju od prvotnog projekta i unaprjeđuje njegove značajke u svrhu 
     - simuliranje rada diskretnih sklopovskih komponenti
   
   - LibreCAD     
-    - dizajn obruba PCB-a i 2D modela kućišta
+    - dizajn obruba PCB-a
+      
+ - FreeCAD Part Design i FreeCAD Sketcher
+    - dizajn 3D modela kućišta 
 
   - VSC + PlatformIO
     - razvoj programskog koda
