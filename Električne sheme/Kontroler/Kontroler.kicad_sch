@@ -7708,16 +7708,6 @@
 		)
 		(uuid "c95739c9-c78d-4d51-90d5-e90f8691935b")
 	)
-	(text "Promijeni osigurač"
-		(exclude_from_sim no)
-		(at 72.136 36.576 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d77bad2b-d940-4905-bd44-66471438dc57")
-	)
 	(text "DC-DC converter"
 		(exclude_from_sim no)
 		(at 197.866 173.99 0)
