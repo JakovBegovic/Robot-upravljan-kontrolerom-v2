@@ -1121,9 +1121,9 @@ AcDbViewportTableRecord
  21
 1
  12
-115.7451973862154
+147.2039818102869
  22
--21.49704946880305
+-30.26034743851723
  13
 0
  23
@@ -1149,7 +1149,7 @@ AcDbViewportTableRecord
  37
 0
  40
-173.2471572953783
+257.8433771323655
  41
 1.832518337408313
  42
@@ -2649,7 +2649,7 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
-*D1
+*D2
  70
     0
 280
@@ -2667,7 +2667,7 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
-*D2
+*D1
  70
     0
 280
@@ -2969,7 +2969,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-*D1
+*D2
  70
     1
  10
@@ -2977,7 +2977,7 @@ AcDbBlockBegin
  20
 0
   3
-*D1
+*D2
   1
 
   0
@@ -3005,7 +3005,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-*D2
+*D1
  70
     1
  10
@@ -3013,7 +3013,7 @@ AcDbBlockBegin
  20
 0
   3
-*D2
+*D1
   1
 
   0
