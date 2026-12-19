@@ -23,7 +23,7 @@ $INSBASE
   9
 $EXTMIN
  10
--5.684341886080801e-14
+-322.15
  20
 -251
  30
@@ -91,7 +91,7 @@ STANDARD
   9
 $CLAYER
   8
-PCB
+0
   9
 $CELTYPE
   6
@@ -1121,9 +1121,9 @@ AcDbViewportTableRecord
  21
 1
  12
-392.5607024328264
+79.02358450214845
  22
-149.6473013300976
+-45.86488719694512
  13
 0
  23
@@ -1149,9 +1149,9 @@ AcDbViewportTableRecord
  37
 0
  40
-819.8985946113796
+91.17248536355069
  41
-1.926735218508997
+1.832518337408313
  42
 50
  43
@@ -2263,7 +2263,7 @@ AcDbLayerTableRecord
   2
 Construction Layer
  70
-    1
+    0
  62
     6
   6
@@ -2649,7 +2649,7 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
-*D2
+*D1
  70
     0
 280
@@ -2667,7 +2667,7 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
-*D1
+*D2
  70
     0
 280
@@ -2969,7 +2969,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-*D2
+*D1
  70
     1
  10
@@ -2977,7 +2977,7 @@ AcDbBlockBegin
  20
 0
   3
-*D2
+*D1
   1
 
   0
@@ -3005,7 +3005,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-*D1
+*D2
  70
     1
  10
@@ -3013,7 +3013,7 @@ AcDbBlockBegin
  20
 0
   3
-*D1
+*D2
   1
 
   0
@@ -16921,6 +16921,30 @@ AcDbSpline
  30
 0
   0
+LINE
+  5
+233
+100
+AcDbEntity
+  8
+Construction Layer
+  6
+ByLayer
+ 62
+  256
+370
+   -1
+100
+AcDbLine
+ 10
+57.5
+ 20
+-134.3167046921479
+ 11
+102.5
+ 21
+-134.3167046921479
+  0
 ENDSEC
   0
 SECTION
@@ -16953,7 +16977,7 @@ AcDbDictionary
   0
 PLOTSETTINGS
   5
-233
+234
 100
 AcDbPlotSettings
   6
